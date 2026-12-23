@@ -238,6 +238,8 @@ R3 learned `192.168.1.0/24` through **IBGP**, so the final routing-table entry s
 
 ## 🗺️ Lab Topology
 
+![Network topology](images/topology.png)
+
 ```
         ┌─────────────── AS 10 ───────────────┐          ┌───────────────────────── AS 20 ─────────────────────────┐
         │                                     │          │                                                          │
@@ -566,6 +568,34 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 16/25/36 ms
 ## 🧰 Skills Demonstrated
 
 `BGP` · `EBGP` · `IBGP` · `BGP Path Attributes` · `NEXT_HOP` · `next-hop-self` · `Best-Path Selection` · `Administrative Distance` · `Routing Table Analysis` · `Cisco IOS` · `GNS3` · `Network Troubleshooting` · `Network Documentation`
+
+---
+
+## 📸 Screenshots
+
+**R3 IP BGP IP route**
+
+![R3 IP BGP IP route](images/01-r3-ip-bgp-ip-route.png)
+
+**R3 IP BGP ping**
+
+![R3 IP BGP ping](images/02-r3-ip-bgp-ping.png)
+
+**R2 configuration**
+
+![R2 configuration](images/03-r2-configuration.png)
+
+**R3 IP BGP**
+
+![R3 IP BGP](images/04-r3-ip-bgp.png)
+
+**R3 ping**
+
+![R3 ping](images/05-r3-ping.png)
+
+**R3 IP route IP BGP**
+
+![R3 IP route IP BGP](images/06-r3-ip-route-ip-bgp.png)
 
 ---
 
